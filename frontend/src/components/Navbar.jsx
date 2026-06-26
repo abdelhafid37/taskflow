@@ -22,10 +22,16 @@ export default function Navbar() {
           <ul className="flex items-center justify-center gap-6">
             {user && (
               <li>
-                <span className="text-sm text-neutral-500 font-semibold">{user?.username}</span>
+                <span className="text-sm text-neutral-500 font-semibold">
+                  {user?.username}
+                </span>
               </li>
             )}
-            <li>{isAuthenticated && <Button onClick={handleLogout}>Logout</Button>}</li>
+            <li>
+              {isAuthenticated && (
+                <Button onClick={handleLogout}>Logout</Button>
+              )}
+            </li>
           </ul>
         </div>
       </div>
