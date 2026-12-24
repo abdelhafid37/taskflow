@@ -160,7 +160,7 @@ NODE_ENV=development
 ### Frontend (.env)
 
 ```
-REACT_APP_API_URL=http://localhost:5000/api
+VITE_API_URL=http://localhost:5000/api
 ```
 
 ## Implementation Steps
